@@ -1,0 +1,13 @@
+Selective dynamics example
+1.0
+4.000 0.000 0.000
+0.000 4.000 0.000
+0.000 0.000 15.000
+Cu
+4
+Selective dynamics
+Cartesian
+0.000 0.000 0.000 F F F
+2.000 0.000 0.000 F F F
+0.000 2.000 2.000 T T T
+2.000 2.000 2.000 T T T
